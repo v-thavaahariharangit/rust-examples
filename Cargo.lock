@@ -2059,9 +2059,9 @@ dependencies = [
 
 [[package]]
 name = "h2"
-version = "0.4.14"
+version = "0.4.21"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "171fefbc92fe4a4de27e0698d6a5b392d6a0e333506bc49133760b3bcf948733"
+checksum = "b634322c4924093fe6a6e05ecbe5717cd3c6014934455f4ae8e5cf14ba3264a8"
 dependencies = [
  "atomic-waker",
  "bytes",
@@ -2225,15 +2225,15 @@ dependencies = [
 name = "hyper"
 version = "0.1.0"
 dependencies = [
- "hyper 1.13.0",
+ "hyper 1.13.1",
  "tokio",
 ]
 
 [[package]]
 name = "hyper"
-version = "1.13.0"
+version = "1.13.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "229c6ff5584df4c6becbfe00567128bac768c8cd32ebc8a8366bd81ed072e8f3"
+checksum = "0b4103e2402359816f712c8d94e2258d6a1af36030e67bdec27448b22526eb0c"
 dependencies = [
  "atomic-waker",
  "bytes",
@@ -2259,7 +2259,7 @@ checksum = "08afdbb5c31130e3034af566421053ab03787c640246a446327f550d11bcb333"
 dependencies = [
  "futures-util",
  "http",
- "hyper 1.13.0",
+ "hyper 1.13.1",
  "hyper-util",
  "rustls",
  "rustls-pki-types",
@@ -2277,7 +2277,7 @@ checksum = "70206fc6890eaca9fde8a0bf71caa2ddfc9fe045ac9e5c70df101a7dbde866e0"
 dependencies = [
  "bytes",
  "http-body-util",
- "hyper 1.13.0",
+ "hyper 1.13.1",
  "hyper-util",
  "native-tls",
  "tokio",
@@ -2298,7 +2298,7 @@ dependencies = [
  "futures-util",
  "http",
  "http-body",
- "hyper 1.13.0",
+ "hyper 1.13.1",
  "ipnet",
  "libc",
  "percent-encoding",
@@ -4098,7 +4098,7 @@ dependencies = [
  "http",
  "http-body",
  "http-body-util",
- "hyper 1.13.0",
+ "hyper 1.13.1",
  "hyper-rustls",
  "hyper-tls",
  "hyper-util",
